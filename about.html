@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Learn about Fairview Presbyterian Church — our history, beliefs, and the people who make up our community in Indianapolis." />
+  <title>About Us | Fairview Presbyterian Church</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ========== SITE HEADER ========== -->
+  <header class="site-header" role="banner">
+    <div class="container">
+      <div class="site-header__inner">
+        <a href="index.html" class="site-logo" aria-label="Fairview Presbyterian Church home">
+          <span class="site-logo__name">Fairview Presbyterian Church</span>
+          <span class="site-logo__tagline">Indianapolis, Indiana</span>
+        </a>
+
+        <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false" onclick="toggleNav(this)">
+          <span></span><span></span><span></span>
+        </button>
+
+        <nav class="site-nav" id="site-nav" role="navigation" aria-label="Main navigation">
+          <a href="index.html">Home</a>
+          <a href="about.html" class="active">About</a>
+          <a href="sermons.html">Sermons</a>
+          <a href="events.html">Events</a>
+          <a href="contact.html">Contact</a>
+          <a href="contact.html" class="btn btn--primary">Plan Your Visit</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+
+    <!-- ========== PAGE HERO ========== -->
+    <section class="page-hero" aria-label="About page header">
+      <div class="container">
+        <p class="page-hero__eyebrow">Who We Are</p>
+        <h1 class="page-hero__title" data-cms="about-hero-title">About Fairview</h1>
+        <p class="page-hero__subtitle" data-cms="about-hero-subtitle">
+          A community shaped by grace, guided by Scripture, and sent to serve.
+        </p>
+      </div>
+    </section>
+
+    <!-- ========== OUR STORY ========== -->
+    <section class="section" aria-labelledby="story-heading">
+      <div class="container">
+        <div class="welcome__grid">
+          <div class="welcome__text">
+            <span class="section__eyebrow">Our History</span>
+            <h2 id="story-heading" data-cms="story-title">Serving Indianapolis Since 1952</h2>
+            <p data-cms="story-body-1">
+              Fairview Presbyterian Church was founded in 1952 by a small group of families
+              who gathered in a living room on the north side of Indianapolis. From those
+              humble beginnings, God grew a congregation that has worshiped, served, and
+              loved this city for over 70 years.
+            </p>
+            <p data-cms="story-body-2">
+              We became a congregation of the Presbyterian Church (USA) in 1955, and
+              our current sanctuary on Meridian Street was dedicated in 1968. Though our
+              building and our city have changed dramatically, our calling remains the same:
+              to worship God, make disciples, and love our neighbors.
+            </p>
+            <p data-cms="story-body-3">
+              Today Fairview is home to approximately 400 active members, with ministries
+              spanning every generation — from nursery to senior adults. We're not perfect,
+              but we're committed to growing together.
+            </p>
+          </div>
+          <div class="welcome__image-placeholder" aria-hidden="true" style="aspect-ratio:3/4;">
+            [ Historic church photo ]
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== BELIEFS ========== -->
+    <section class="section section--alt" aria-labelledby="beliefs-heading">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__eyebrow">What We Believe</span>
+          <h2 class="section__title" id="beliefs-heading">Our Core Beliefs</h2>
+          <p class="section__subtitle" data-cms="beliefs-intro">
+            We hold to the historic Christian faith as summarized in the Westminster
+            Confession and expressed in our life together.
+          </p>
+          <hr class="divider" aria-hidden="true" />
+        </div>
+
+        <div class="beliefs-grid" data-cms-collection="beliefs">
+
+          <div class="belief-item" data-cms-item="belief">
+            <div class="belief-item__icon" aria-hidden="true">&#128214;</div>
+            <div>
+              <h3 class="belief-item__title" data-cms="title">Scripture Alone</h3>
+              <p class="belief-item__text" data-cms="body">
+                We believe the Bible is the inspired, authoritative Word of God —
+                the supreme rule of faith and life for every believer.
+              </p>
+            </div>
+          </div>
+
+          <div class="belief-item" data-cms-item="belief">
+            <div class="belief-item__icon" aria-hidden="true">&#10014;</div>
+            <div>
+              <h3 class="belief-item__title" data-cms="title">Grace Alone</h3>
+              <p class="belief-item__text" data-cms="body">
+                Salvation is entirely God's gift, received through faith —
+                not earned by our efforts or merit. We celebrate this liberating truth.
+              </p>
+            </div>
+          </div>
+
+          <div class="belief-item" data-cms-item="belief">
+            <div class="belief-item__icon" aria-hidden="true">&#9654;</div>
+            <div>
+              <h3 class="belief-item__title" data-cms="title">Resurrection &amp; Hope</h3>
+              <p class="belief-item__text" data-cms="body">
+                Jesus rose bodily from the dead, and his resurrection is the foundation
+                of our hope — both for eternal life and for renewal in the present.
+              </p>
+            </div>
+          </div>
+
+          <div class="belief-item" data-cms-item="belief">
+            <div class="belief-item__icon" aria-hidden="true">&#128101;</div>
+            <div>
+              <h3 class="belief-item__title" data-cms="title">Community &amp; Covenant</h3>
+              <p class="belief-item__text" data-cms="body">
+                God calls people into covenant community. We are shaped together by baptism,
+                the Lord's Supper, shared prayer, and mutual accountability.
+              </p>
+            </div>
+          </div>
+
+          <div class="belief-item" data-cms-item="belief">
+            <div class="belief-item__icon" aria-hidden="true">&#9679;</div>
+            <div>
+              <h3 class="belief-item__title" data-cms="title">The Trinity</h3>
+              <p class="belief-item__text" data-cms="body">
+                We worship one God in three persons — Father, Son, and Holy Spirit —
+                whose eternal relationship of love is the source of all life and community.
+              </p>
+            </div>
+          </div>
+
+          <div class="belief-item" data-cms-item="belief">
+            <div class="belief-item__icon" aria-hidden="true">&#127758;</div>
+            <div>
+              <h3 class="belief-item__title" data-cms="title">Mission &amp; Justice</h3>
+              <p class="belief-item__text" data-cms="body">
+                Following Jesus means caring for the poor, pursuing justice, and proclaiming
+                good news in word and deed — locally and globally.
+              </p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== MISSION & VALUES ========== -->
+    <section class="section" aria-labelledby="mission-heading">
+      <div class="container" style="max-width:760px;">
+        <div class="section__header">
+          <span class="section__eyebrow">Why We Exist</span>
+          <h2 class="section__title" id="mission-heading">Mission &amp; Vision</h2>
+          <hr class="divider" aria-hidden="true" />
+        </div>
+
+        <div style="text-align:center;">
+          <p style="font-family:var(--font-serif); font-size:1.35rem; color:var(--color-navy); line-height:1.5; margin-bottom:1.5rem;" data-cms="mission-statement">
+            &ldquo;To glorify God by making disciples of Jesus Christ who love Indianapolis
+            and transform it with the gospel.&rdquo;
+          </p>
+          <p data-cms="vision-body-1">
+            Our vision is a city where every neighborhood is touched by the presence of
+            a grace-filled, justice-seeking, gospel-proclaiming community. We pursue that
+            vision one person, one family, and one act of service at a time.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== STAFF ========== -->
+    <section class="section section--alt" aria-labelledby="staff-heading">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__eyebrow">Our Team</span>
+          <h2 class="section__title" id="staff-heading">Meet the Staff</h2>
+          <hr class="divider" aria-hidden="true" />
+        </div>
+
+        <div class="staff-grid" data-cms-collection="staff">
+
+          <div class="staff-card" data-cms-item="staff-member">
+            <div class="staff-card__photo" aria-hidden="true">[ Photo ]</div>
+            <h3 class="staff-card__name" data-cms="name">Rev. James Whitfield</h3>
+            <span class="staff-card__role" data-cms="role">Senior Pastor</span>
+            <p class="staff-card__bio" data-cms="bio">
+              Pastor James has served Fairview since 2014. He holds an M.Div. from Princeton
+              Theological Seminary and is passionate about preaching, pastoral care, and
+              the renewal of cities through the gospel.
+            </p>
+          </div>
+
+          <div class="staff-card" data-cms-item="staff-member">
+            <div class="staff-card__photo" aria-hidden="true">[ Photo ]</div>
+            <h3 class="staff-card__name" data-cms="name">Rev. Maria Santos</h3>
+            <span class="staff-card__role" data-cms="role">Associate Pastor, Discipleship</span>
+            <p class="staff-card__bio" data-cms="bio">
+              Pastor Maria oversees adult formation, small groups, and leadership development.
+              She earned her M.Div. from McCormick Theological Seminary and loves helping
+              people connect faith to everyday life.
+            </p>
+          </div>
+
+          <div class="staff-card" data-cms-item="staff-member">
+            <div class="staff-card__photo" aria-hidden="true">[ Photo ]</div>
+            <h3 class="staff-card__name" data-cms="name">David Chen</h3>
+            <span class="staff-card__role" data-cms="role">Director of Worship</span>
+            <p class="staff-card__bio" data-cms="bio">
+              David leads our worship teams for both Sunday services. A classically trained
+              musician with a gift for contemporary expression, he's been at Fairview since 2018.
+            </p>
+          </div>
+
+          <div class="staff-card" data-cms-item="staff-member">
+            <div class="staff-card__photo" aria-hidden="true">[ Photo ]</div>
+            <h3 class="staff-card__name" data-cms="name">Amara Osei</h3>
+            <span class="staff-card__role" data-cms="role">Director of Children &amp; Youth</span>
+            <p class="staff-card__bio" data-cms="bio">
+              Amara brings energy and creativity to our ministry for kids and teens. She
+              holds a degree in Christian Education and has a heart for the next generation.
+            </p>
+          </div>
+
+          <div class="staff-card" data-cms-item="staff-member">
+            <div class="staff-card__photo" aria-hidden="true">[ Photo ]</div>
+            <h3 class="staff-card__name" data-cms="name">Linda Hartwell</h3>
+            <span class="staff-card__role" data-cms="role">Church Administrator</span>
+            <p class="staff-card__bio" data-cms="bio">
+              Linda keeps the day-to-day operations of Fairview running smoothly. She has
+              been an indispensable part of our staff since 2008 and knows everyone by name.
+            </p>
+          </div>
+
+          <div class="staff-card" data-cms-item="staff-member">
+            <div class="staff-card__photo" aria-hidden="true">[ Photo ]</div>
+            <h3 class="staff-card__name" data-cms="name">Marcus Webb</h3>
+            <span class="staff-card__role" data-cms="role">Director of Outreach</span>
+            <p class="staff-card__bio" data-cms="bio">
+              Marcus coordinates Fairview's partnerships with local nonprofits, our food
+              pantry ministry, and mission trips. He's passionate about tangible expressions
+              of the gospel in Indianapolis.
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== DENOMINATION ========== -->
+    <section class="section" aria-labelledby="denom-heading">
+      <div class="container" style="max-width:760px; text-align:center;">
+        <span class="section__eyebrow">Our Affiliation</span>
+        <h2 class="section__title" id="denom-heading">Presbyterian Church (USA)</h2>
+        <hr class="divider" aria-hidden="true" style="margin-bottom:1.5rem;" />
+        <p data-cms="denomination-body">
+          Fairview is a congregation of the Presbyterian Church (USA), part of the Wabash
+          Valley Presbytery. As a connectional church, we are linked to a broader family of
+          congregations across the country and the world — sharing resources, supporting
+          missionaries, and working together for the kingdom.
+        </p>
+        <a href="contact.html" class="btn btn--outline-navy" style="margin-top:1.5rem;">Connect With Us</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========== SITE FOOTER ========== -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="site-footer__grid">
+        <div class="footer-brand">
+          <p class="footer-brand__name">Fairview Presbyterian Church</p>
+          <p class="footer-brand__tagline">Indianapolis, Indiana &mdash; Est. 1952</p>
+          <p class="footer-brand__desc">
+            A community of faith rooted in the Reformed tradition, committed to loving God
+            and serving our neighbors in Indianapolis and beyond.
+          </p>
+        </div>
+        <div class="footer-col">
+          <h3 class="footer-col__heading">Quick Links</h3>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="sermons.html">Sermons</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3 class="footer-col__heading">Ministries</h3>
+          <ul>
+            <li><a href="#">Children &amp; Youth</a></li>
+            <li><a href="#">Small Groups</a></li>
+            <li><a href="#">Women's Ministry</a></li>
+            <li><a href="#">Men's Ministry</a></li>
+            <li><a href="#">Community Outreach</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3 class="footer-col__heading">Contact</h3>
+          <div class="footer-contact-item">
+            <span>&#128205;</span>
+            <span>4820 N. Meridian Street<br>Indianapolis, IN 46208</span>
+          </div>
+          <div class="footer-contact-item">
+            <span>&#128222;</span>
+            <span>(317) 555-0192</span>
+          </div>
+          <div class="footer-contact-item">
+            <span>&#9993;</span>
+            <span>hello@fairviewpres.org</span>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Fairview Presbyterian Church. All rights reserved.</span>
+        <span><a href="#">Privacy Policy</a> &middot; <a href="#">Accessibility</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    function toggleNav(btn) {
+      const nav = document.getElementById('site-nav');
+      const open = nav.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open);
+    }
+  </script>
+
+</body>
+</html>

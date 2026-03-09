@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Contact Fairview Presbyterian Church in Indianapolis. We'd love to hear from you — plan a visit, ask a question, or connect with our team." />
+  <title>Contact | Fairview Presbyterian Church</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ========== SITE HEADER ========== -->
+  <header class="site-header" role="banner">
+    <div class="container">
+      <div class="site-header__inner">
+        <a href="index.html" class="site-logo" aria-label="Fairview Presbyterian Church home">
+          <span class="site-logo__name">Fairview Presbyterian Church</span>
+          <span class="site-logo__tagline">Indianapolis, Indiana</span>
+        </a>
+
+        <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false" onclick="toggleNav(this)">
+          <span></span><span></span><span></span>
+        </button>
+
+        <nav class="site-nav" id="site-nav" role="navigation" aria-label="Main navigation">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="sermons.html">Sermons</a>
+          <a href="events.html">Events</a>
+          <a href="contact.html" class="active">Contact</a>
+          <a href="contact.html" class="btn btn--primary">Plan Your Visit</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+
+    <!-- ========== PAGE HERO ========== -->
+    <section class="page-hero" aria-label="Contact page header">
+      <div class="container">
+        <p class="page-hero__eyebrow">Get in Touch</p>
+        <h1 class="page-hero__title" data-cms="contact-hero-title">We'd Love to Hear From You</h1>
+        <p class="page-hero__subtitle" data-cms="contact-hero-subtitle">
+          Whether you're visiting for the first time or have questions for our team —
+          we're here and glad you reached out.
+        </p>
+      </div>
+    </section>
+
+    <!-- ========== CONTACT MAIN ========== -->
+    <section class="section" aria-labelledby="contact-main-heading">
+      <div class="container">
+        <div class="contact-grid">
+
+          <!-- Contact Info Column -->
+          <div class="contact-info">
+            <h2 id="contact-main-heading" data-cms="contact-info-title">Contact Information</h2>
+            <p data-cms="contact-info-body">
+              Our office is open Monday through Friday, 9:00 AM to 4:00 PM. Feel free to
+              call, email, or stop by in person. We'll get back to you as soon as we can.
+            </p>
+
+            <div class="contact-detail" data-cms-item="contact-address">
+              <div class="contact-detail__icon" aria-hidden="true">&#128205;</div>
+              <div>
+                <p class="contact-detail__label">Address</p>
+                <p class="contact-detail__value" data-cms="value">
+                  4820 N. Meridian Street<br>
+                  Indianapolis, IN 46208
+                </p>
+              </div>
+            </div>
+
+            <div class="contact-detail" data-cms-item="contact-phone">
+              <div class="contact-detail__icon" aria-hidden="true">&#128222;</div>
+              <div>
+                <p class="contact-detail__label">Phone</p>
+                <p class="contact-detail__value">
+                  <a href="tel:+13175550192" data-cms="value">(317) 555-0192</a>
+                </p>
+              </div>
+            </div>
+
+            <div class="contact-detail" data-cms-item="contact-email">
+              <div class="contact-detail__icon" aria-hidden="true">&#9993;</div>
+              <div>
+                <p class="contact-detail__label">Email</p>
+                <p class="contact-detail__value">
+                  <a href="mailto:hello@fairviewpres.org" data-cms="value">hello@fairviewpres.org</a>
+                </p>
+              </div>
+            </div>
+
+            <div class="contact-detail" data-cms-item="contact-hours">
+              <div class="contact-detail__icon" aria-hidden="true">&#128336;</div>
+              <div>
+                <p class="contact-detail__label">Office Hours</p>
+                <p class="contact-detail__value" data-cms="value">
+                  Monday – Friday<br>9:00 AM – 4:00 PM
+                </p>
+              </div>
+            </div>
+
+            <!-- Service Times -->
+            <div style="margin-top:2rem; padding:1.5rem; background:var(--color-cream); border-radius:var(--radius); border-left:4px solid var(--color-gold);">
+              <p style="font-size:0.78rem; font-weight:700; letter-spacing:0.08em; text-transform:uppercase; color:var(--color-gold); margin-bottom:0.75rem;">
+                Sunday Services
+              </p>
+              <p style="font-size:0.95rem; color:var(--color-text); margin-bottom:0.3rem;" data-cms="service-1">
+                <strong>9:00 AM</strong> — Traditional Worship
+              </p>
+              <p style="font-size:0.95rem; color:var(--color-text); margin-bottom:0.3rem;" data-cms="service-2">
+                <strong>10:00 AM</strong> — Sunday School (all ages)
+              </p>
+              <p style="font-size:0.95rem; color:var(--color-text); margin-bottom:0;" data-cms="service-3">
+                <strong>11:00 AM</strong> — Contemporary Worship
+              </p>
+            </div>
+          </div>
+
+          <!-- Contact Form Column -->
+          <div>
+            <form class="form" action="#" method="POST" novalidate aria-label="Contact form">
+              <h2>Send Us a Message</h2>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="first-name">First Name <span aria-hidden="true" style="color:var(--color-gold);">*</span></label>
+                  <input
+                    type="text"
+                    id="first-name"
+                    name="first_name"
+                    placeholder="Jane"
+                    required
+                    autocomplete="given-name"
+                  />
+                </div>
+                <div class="form-group">
+                  <label for="last-name">Last Name <span aria-hidden="true" style="color:var(--color-gold);">*</span></label>
+                  <input
+                    type="text"
+                    id="last-name"
+                    name="last_name"
+                    placeholder="Smith"
+                    required
+                    autocomplete="family-name"
+                  />
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="email">Email Address <span aria-hidden="true" style="color:var(--color-gold);">*</span></label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  placeholder="jane@example.com"
+                  required
+                  autocomplete="email"
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="phone">Phone Number <span style="color:var(--color-text-muted); font-weight:400;">(optional)</span></label>
+                <input
+                  type="tel"
+                  id="phone"
+                  name="phone"
+                  placeholder="(317) 555-0000"
+                  autocomplete="tel"
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="subject">Subject <span aria-hidden="true" style="color:var(--color-gold);">*</span></label>
+                <select id="subject" name="subject" required>
+                  <option value="" disabled selected>Select a topic…</option>
+                  <option value="visit">Planning a Visit</option>
+                  <option value="membership">Membership Inquiry</option>
+                  <option value="smallgroup">Small Groups</option>
+                  <option value="prayer">Prayer Request</option>
+                  <option value="pastoral">Pastoral Care</option>
+                  <option value="event">Event Information</option>
+                  <option value="giving">Giving / Stewardship</option>
+                  <option value="other">Other</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="message">Message <span aria-hidden="true" style="color:var(--color-gold);">*</span></label>
+                <textarea
+                  id="message"
+                  name="message"
+                  placeholder="How can we help you?"
+                  required
+                  rows="5"
+                ></textarea>
+              </div>
+
+              <div class="form-group" style="flex-direction:row; align-items:flex-start; gap:0.65rem;">
+                <input
+                  type="checkbox"
+                  id="newsletter"
+                  name="newsletter"
+                  style="width:auto; margin-top:3px; flex-shrink:0;"
+                />
+                <label for="newsletter" style="font-weight:400; font-size:0.88rem; cursor:pointer;">
+                  I'd like to receive Fairview's weekly newsletter and updates.
+                </label>
+              </div>
+
+              <button type="submit" class="btn btn--primary" style="width:100%; margin-top:0.5rem; font-size:1rem; padding:0.85rem;">
+                Send Message
+              </button>
+
+              <p style="font-size:0.78rem; color:var(--color-text-muted); margin-top:0.75rem; text-align:center;">
+                We typically respond within 1–2 business days.
+              </p>
+            </form>
+          </div>
+
+        </div>
+
+        <!-- Map Placeholder -->
+        <div class="map-placeholder" aria-label="Map placeholder — embed Google Map here" data-cms="map-embed">
+          <span style="font-size:1.5rem;">&#128205;</span>
+          <span>[ Google Map Embed — 4820 N. Meridian St., Indianapolis, IN 46208 ]</span>
+          <span style="font-size:0.78rem; opacity:0.7;">Replace with &lt;iframe&gt; embed from Google Maps</span>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ========== PLAN YOUR VISIT ========== -->
+    <section class="section section--alt" aria-labelledby="visit-heading">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__eyebrow">First Time?</span>
+          <h2 class="section__title" id="visit-heading">What to Expect</h2>
+          <p class="section__subtitle" data-cms="visit-intro">
+            We know visiting a new church can feel like a big step. Here's what you can expect
+            when you come to Fairview.
+          </p>
+          <hr class="divider" aria-hidden="true" />
+        </div>
+
+        <div class="cards-grid" data-cms-collection="visit-info">
+          <div class="card">
+            <div class="card__body" style="padding:2rem;">
+              <div style="font-size:2rem; margin-bottom:0.75rem;">&#128640;</div>
+              <h3 class="card__title" data-cms="title">Parking &amp; Arrival</h3>
+              <p class="card__excerpt" data-cms="body">
+                Free parking is available in our lot on Fairview Avenue, just north of the
+                main entrance. Look for the "Welcome" signs — greeters will be at every door
+                starting 20 minutes before each service.
+              </p>
+            </div>
+          </div>
+          <div class="card">
+            <div class="card__body" style="padding:2rem;">
+              <div style="font-size:2rem; margin-bottom:0.75rem;">&#128118;</div>
+              <h3 class="card__title" data-cms="title">Children &amp; Family</h3>
+              <p class="card__excerpt" data-cms="body">
+                Childcare is available for infants and toddlers at both services. Children
+                in K–5th grade are welcome to stay in worship or attend Children's Church
+                after the opening songs.
+              </p>
+            </div>
+          </div>
+          <div class="card">
+            <div class="card__body" style="padding:2rem;">
+              <div style="font-size:2rem; margin-bottom:0.75rem;">&#128083;</div>
+              <h3 class="card__title" data-cms="title">What to Wear</h3>
+              <p class="card__excerpt" data-cms="body">
+                Come as you are — really. You'll see everything from jeans to dress clothes
+                on any given Sunday. We care far more about you being present than what
+                you're wearing.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== PASTORAL STAFF DIRECT CONTACTS ========== -->
+    <section class="section" aria-labelledby="staff-contact-heading">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__eyebrow">Our Team</span>
+          <h2 class="section__title" id="staff-contact-heading">Reach Our Staff Directly</h2>
+          <hr class="divider" aria-hidden="true" />
+        </div>
+
+        <div style="display:grid; grid-template-columns:repeat(3,1fr); gap:1.5rem;" data-cms-collection="staff-contacts">
+
+          <div style="text-align:center; padding:2rem; background:var(--color-cream); border-radius:var(--radius); box-shadow:var(--shadow);" data-cms-item="staff-contact">
+            <div class="staff-card__photo" style="margin-bottom:0.75rem;" aria-hidden="true">[ Photo ]</div>
+            <h3 style="font-size:1rem; margin-bottom:0.2rem;" data-cms="name">Rev. James Whitfield</h3>
+            <span style="font-size:0.82rem; color:var(--color-gold); font-weight:600; display:block; margin-bottom:0.6rem;" data-cms="role">Senior Pastor</span>
+            <a href="mailto:james@fairviewpres.org" style="font-size:0.85rem; color:var(--color-navy);" data-cms="email">james@fairviewpres.org</a>
+          </div>
+
+          <div style="text-align:center; padding:2rem; background:var(--color-cream); border-radius:var(--radius); box-shadow:var(--shadow);" data-cms-item="staff-contact">
+            <div class="staff-card__photo" style="margin-bottom:0.75rem;" aria-hidden="true">[ Photo ]</div>
+            <h3 style="font-size:1rem; margin-bottom:0.2rem;" data-cms="name">Rev. Maria Santos</h3>
+            <span style="font-size:0.82rem; color:var(--color-gold); font-weight:600; display:block; margin-bottom:0.6rem;" data-cms="role">Associate Pastor</span>
+            <a href="mailto:maria@fairviewpres.org" style="font-size:0.85rem; color:var(--color-navy);" data-cms="email">maria@fairviewpres.org</a>
+          </div>
+
+          <div style="text-align:center; padding:2rem; background:var(--color-cream); border-radius:var(--radius); box-shadow:var(--shadow);" data-cms-item="staff-contact">
+            <div class="staff-card__photo" style="margin-bottom:0.75rem;" aria-hidden="true">[ Photo ]</div>
+            <h3 style="font-size:1rem; margin-bottom:0.2rem;" data-cms="name">Linda Hartwell</h3>
+            <span style="font-size:0.82rem; color:var(--color-gold); font-weight:600; display:block; margin-bottom:0.6rem;" data-cms="role">Church Administrator</span>
+            <a href="mailto:office@fairviewpres.org" style="font-size:0.85rem; color:var(--color-navy);" data-cms="email">office@fairviewpres.org</a>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========== SITE FOOTER ========== -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="site-footer__grid">
+        <div class="footer-brand">
+          <p class="footer-brand__name">Fairview Presbyterian Church</p>
+          <p class="footer-brand__tagline">Indianapolis, Indiana &mdash; Est. 1952</p>
+          <p class="footer-brand__desc">
+            A community of faith rooted in the Reformed tradition, committed to loving God
+            and serving our neighbors in Indianapolis and beyond.
+          </p>
+        </div>
+        <div class="footer-col">
+          <h3 class="footer-col__heading">Quick Links</h3>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="sermons.html">Sermons</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3 class="footer-col__heading">Ministries</h3>
+          <ul>
+            <li><a href="#">Children &amp; Youth</a></li>
+            <li><a href="#">Small Groups</a></li>
+            <li><a href="#">Women's Ministry</a></li>
+            <li><a href="#">Men's Ministry</a></li>
+            <li><a href="#">Community Outreach</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3 class="footer-col__heading">Contact</h3>
+          <div class="footer-contact-item">
+            <span>&#128205;</span>
+            <span>4820 N. Meridian Street<br>Indianapolis, IN 46208</span>
+          </div>
+          <div class="footer-contact-item">
+            <span>&#128222;</span>
+            <span>(317) 555-0192</span>
+          </div>
+          <div class="footer-contact-item">
+            <span>&#9993;</span>
+            <span>hello@fairviewpres.org</span>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Fairview Presbyterian Church. All rights reserved.</span>
+        <span><a href="#">Privacy Policy</a> &middot; <a href="#">Accessibility</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    function toggleNav(btn) {
+      const nav = document.getElementById('site-nav');
+      const open = nav.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open);
+    }
+  </script>
+
+</body>
+</html>

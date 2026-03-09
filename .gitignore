@@ -1,0 +1,24 @@
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor directories
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Logs
+*.log
+npm-debug.log*
+
+# Dependency directories (for when a build tool is added later)
+node_modules/
+.env
+.env.local
+
+# Build output (for when a static site generator is added later)
+dist/
+_site/
+.cache/

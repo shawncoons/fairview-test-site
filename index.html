@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Fairview Presbyterian Church — A welcoming congregation in Indianapolis, IN. Rooted in faith, growing in community." />
+  <title>Fairview Presbyterian Church | Indianapolis, IN</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ========== SITE HEADER ========== -->
+  <header class="site-header" role="banner">
+    <div class="container">
+      <div class="site-header__inner">
+        <a href="index.html" class="site-logo" aria-label="Fairview Presbyterian Church home">
+          <span class="site-logo__name">Fairview Presbyterian Church</span>
+          <span class="site-logo__tagline">Indianapolis, Indiana</span>
+        </a>
+
+        <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false" onclick="toggleNav(this)">
+          <span></span><span></span><span></span>
+        </button>
+
+        <nav class="site-nav" id="site-nav" role="navigation" aria-label="Main navigation">
+          <a href="index.html" class="active">Home</a>
+          <a href="about.html">About</a>
+          <a href="sermons.html">Sermons</a>
+          <a href="events.html">Events</a>
+          <a href="contact.html">Contact</a>
+          <a href="contact.html" class="btn btn--primary">Plan Your Visit</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+
+    <!-- ========== HERO ========== -->
+    <section class="hero" aria-label="Welcome">
+      <div class="container">
+        <div class="hero__inner">
+          <p class="hero__eyebrow" data-cms="hero-eyebrow">Indianapolis, Indiana</p>
+          <h1 class="hero__title" data-cms="hero-title">
+            <em>Rooted in Faith,</em><br>
+            Growing in Community
+          </h1>
+          <p class="hero__body" data-cms="hero-body">
+            Welcome to Fairview Presbyterian Church — a warm, welcoming congregation
+            where all are invited to encounter God, build lasting relationships, and
+            serve our neighbors together.
+          </p>
+          <div class="hero__actions">
+            <a href="contact.html" class="btn btn--primary">Plan Your Visit</a>
+            <a href="about.html" class="btn btn--outline">Learn About Us</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== SERVICE TIMES BANNER ========== -->
+    <aside class="service-times" aria-label="Service times">
+      <div class="container">
+        <div class="service-times__inner">
+          <div class="service-time-item" data-cms="service-time-1">
+            <span class="service-time-item__label">Sunday Worship</span>
+            <span class="service-time-item__value">9:00 AM &amp; 11:00 AM</span>
+          </div>
+          <div class="service-times__divider" aria-hidden="true"></div>
+          <div class="service-time-item" data-cms="service-time-2">
+            <span class="service-time-item__label">Sunday School</span>
+            <span class="service-time-item__value">10:00 AM</span>
+          </div>
+          <div class="service-times__divider" aria-hidden="true"></div>
+          <div class="service-time-item" data-cms="service-time-3">
+            <span class="service-time-item__label">Wednesday Prayer</span>
+            <span class="service-time-item__value">7:00 PM</span>
+          </div>
+          <div class="service-times__divider" aria-hidden="true"></div>
+          <div class="service-time-item" data-cms="service-time-address">
+            <span class="service-time-item__label">Location</span>
+            <span class="service-time-item__value">4820 N. Meridian St., Indianapolis</span>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- ========== WELCOME ========== -->
+    <section class="section welcome" aria-labelledby="welcome-heading">
+      <div class="container">
+        <div class="welcome__grid">
+          <div class="welcome__image-placeholder" aria-hidden="true">
+            [ Church building photo ]
+          </div>
+          <div class="welcome__text">
+            <span class="section__eyebrow">Our Community</span>
+            <h2 id="welcome-heading" data-cms="welcome-title">
+              A Place to Belong,<br>Whatever Your Story
+            </h2>
+            <p data-cms="welcome-body-1">
+              Whether you're a lifelong Presbyterian or exploring faith for the very first time,
+              Fairview is a place where honest questions are welcomed, grace is extended freely,
+              and every person is valued.
+            </p>
+            <p data-cms="welcome-body-2">
+              We're a diverse congregation shaped by the Reformed tradition, committed to
+              Scripture, and energized by a love for our city. Come as you are.
+            </p>
+            <a href="about.html" class="btn btn--outline-navy">Our Story &amp; Mission</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== RECENT SERMONS ========== -->
+    <section class="section section--alt" aria-labelledby="sermons-heading">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__eyebrow">From the Pulpit</span>
+          <h2 class="section__title" id="sermons-heading">Recent Sermons</h2>
+          <p class="section__subtitle">Catch up on the latest messages from our teaching team.</p>
+          <hr class="divider" aria-hidden="true" />
+        </div>
+
+        <div class="cards-grid" data-cms-collection="recent-sermons">
+
+          <article class="card" data-cms-item="sermon">
+            <div class="card__image-placeholder" aria-hidden="true">[ Sermon thumbnail ]</div>
+            <div class="card__body">
+              <p class="card__meta" data-cms="series">Series: The Sermon on the Mount</p>
+              <h3 class="card__title" data-cms="title">The Beatitudes: Blessings for the Broken</h3>
+              <p class="card__excerpt" data-cms="excerpt">
+                Pastor James walks through the opening verses of the Beatitudes and what it
+                means to be "poor in spirit" in a world that prizes self-sufficiency.
+              </p>
+              <a href="sermons.html" class="card__link">Listen Now</a>
+            </div>
+          </article>
+
+          <article class="card" data-cms-item="sermon">
+            <div class="card__image-placeholder" aria-hidden="true">[ Sermon thumbnail ]</div>
+            <div class="card__body">
+              <p class="card__meta" data-cms="series">Series: The Sermon on the Mount</p>
+              <h3 class="card__title" data-cms="title">Salt and Light in a Divided World</h3>
+              <p class="card__excerpt" data-cms="excerpt">
+                How do we live as salt and light in communities increasingly defined by
+                polarization? A timely word for our cultural moment.
+              </p>
+              <a href="sermons.html" class="card__link">Listen Now</a>
+            </div>
+          </article>
+
+          <article class="card" data-cms-item="sermon">
+            <div class="card__image-placeholder" aria-hidden="true">[ Sermon thumbnail ]</div>
+            <div class="card__body">
+              <p class="card__meta" data-cms="series">Series: Psalms for Hard Days</p>
+              <h3 class="card__title" data-cms="title">Psalm 46: God Is Our Refuge</h3>
+              <p class="card__excerpt" data-cms="excerpt">
+                In seasons of uncertainty and upheaval, the Psalmist points us toward an
+                anchor that does not move. A word of deep comfort.
+              </p>
+              <a href="sermons.html" class="card__link">Listen Now</a>
+            </div>
+          </article>
+
+        </div>
+
+        <div style="text-align:center; margin-top:2.5rem;">
+          <a href="sermons.html" class="btn btn--outline-navy">View All Sermons</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== SCRIPTURE BANNER ========== -->
+    <section class="scripture-banner" aria-label="Scripture quote">
+      <div class="container">
+        <blockquote data-cms="scripture-quote">
+          &ldquo;For I know the plans I have for you, declares the Lord, plans to prosper you
+          and not to harm you, plans to give you hope and a future.&rdquo;
+        </blockquote>
+        <cite data-cms="scripture-reference">Jeremiah 29:11 (NIV)</cite>
+      </div>
+    </section>
+
+    <!-- ========== UPCOMING EVENTS ========== -->
+    <section class="section" aria-labelledby="events-heading">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__eyebrow">What's Happening</span>
+          <h2 class="section__title" id="events-heading">Upcoming Events</h2>
+          <hr class="divider" aria-hidden="true" />
+        </div>
+
+        <div class="events-list" data-cms-collection="upcoming-events">
+
+          <div class="event-row" data-cms-item="event">
+            <div class="event-row__date" aria-label="March 16">
+              <div class="event-row__date-month">Mar</div>
+              <div class="event-row__date-day">16</div>
+            </div>
+            <div class="event-row__info">
+              <h3 data-cms="title">Spring Volunteer Day</h3>
+              <p data-cms="details">Saturday, 9:00 AM – 1:00 PM &bull; Church Grounds</p>
+            </div>
+            <a href="events.html" class="btn btn--outline-navy" style="white-space:nowrap;">Details</a>
+          </div>
+
+          <div class="event-row" data-cms-item="event">
+            <div class="event-row__date" aria-label="March 21">
+              <div class="event-row__date-month">Mar</div>
+              <div class="event-row__date-day">21</div>
+            </div>
+            <div class="event-row__info">
+              <h3 data-cms="title">Women's Bible Study Kickoff</h3>
+              <p data-cms="details">Friday, 10:00 AM – Noon &bull; Room 104</p>
+            </div>
+            <a href="events.html" class="btn btn--outline-navy" style="white-space:nowrap;">Details</a>
+          </div>
+
+          <div class="event-row" data-cms-item="event">
+            <div class="event-row__date" aria-label="March 28">
+              <div class="event-row__date-month">Mar</div>
+              <div class="event-row__date-day">28</div>
+            </div>
+            <div class="event-row__info">
+              <h3 data-cms="title">Palm Sunday Special Service</h3>
+              <p data-cms="details">Sunday, 9:00 AM &amp; 11:00 AM &bull; Sanctuary</p>
+            </div>
+            <a href="events.html" class="btn btn--outline-navy" style="white-space:nowrap;">Details</a>
+          </div>
+
+          <div class="event-row" data-cms-item="event">
+            <div class="event-row__date" aria-label="April 1">
+              <div class="event-row__date-month">Apr</div>
+              <div class="event-row__date-day">1</div>
+            </div>
+            <div class="event-row__info">
+              <h3 data-cms="title">Maundy Thursday Communion</h3>
+              <p data-cms="details">Thursday, 7:00 PM &bull; Sanctuary</p>
+            </div>
+            <a href="events.html" class="btn btn--outline-navy" style="white-space:nowrap;">Details</a>
+          </div>
+
+        </div>
+
+        <div style="text-align:center; margin-top:2.5rem;">
+          <a href="events.html" class="btn btn--outline-navy">View Full Calendar</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== GET CONNECTED ========== -->
+    <section class="section section--alt" aria-labelledby="connect-heading">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__eyebrow">Next Steps</span>
+          <h2 class="section__title" id="connect-heading">Ways to Get Involved</h2>
+          <p class="section__subtitle">There's a place for everyone at Fairview.</p>
+          <hr class="divider" aria-hidden="true" />
+        </div>
+
+        <div class="cards-grid" data-cms-collection="ministries">
+          <div class="card">
+            <div class="card__body" style="padding:2rem;">
+              <div style="font-size:2rem; margin-bottom:0.75rem;">&#9764;</div>
+              <h3 class="card__title" data-cms="title">Sunday Worship</h3>
+              <p class="card__excerpt" data-cms="body">
+                Join us for vibrant, Christ-centered worship every Sunday morning. Both services
+                feature live music, Scripture, and relevant preaching.
+              </p>
+              <a href="contact.html" class="card__link">Plan Your Visit</a>
+            </div>
+          </div>
+          <div class="card">
+            <div class="card__body" style="padding:2rem;">
+              <div style="font-size:2rem; margin-bottom:0.75rem;">&#128101;</div>
+              <h3 class="card__title" data-cms="title">Small Groups</h3>
+              <p class="card__excerpt" data-cms="body">
+                Deepen your faith and build real friendships in one of our weekly small groups —
+                meeting in homes across Indianapolis throughout the week.
+              </p>
+              <a href="contact.html" class="card__link">Find a Group</a>
+            </div>
+          </div>
+          <div class="card">
+            <div class="card__body" style="padding:2rem;">
+              <div style="font-size:2rem; margin-bottom:0.75rem;">&#10084;</div>
+              <h3 class="card__title" data-cms="title">Serve &amp; Give</h3>
+              <p class="card__excerpt" data-cms="body">
+                Use your gifts to serve our congregation and our city. From food pantry
+                volunteering to worship team, there's a role for you.
+              </p>
+              <a href="contact.html" class="card__link">Get Involved</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========== SITE FOOTER ========== -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="site-footer__grid">
+
+        <div class="footer-brand">
+          <p class="footer-brand__name">Fairview Presbyterian Church</p>
+          <p class="footer-brand__tagline">Indianapolis, Indiana &mdash; Est. 1952</p>
+          <p class="footer-brand__desc" data-cms="footer-about">
+            A community of faith rooted in the Reformed tradition, committed to loving God
+            and serving our neighbors in Indianapolis and beyond.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-col__heading">Quick Links</h3>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="sermons.html">Sermons</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-col__heading">Ministries</h3>
+          <ul>
+            <li><a href="#">Children &amp; Youth</a></li>
+            <li><a href="#">Small Groups</a></li>
+            <li><a href="#">Women's Ministry</a></li>
+            <li><a href="#">Men's Ministry</a></li>
+            <li><a href="#">Community Outreach</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-col__heading">Contact</h3>
+          <div class="footer-contact-item" data-cms="footer-address">
+            <span>&#128205;</span>
+            <span>4820 N. Meridian Street<br>Indianapolis, IN 46208</span>
+          </div>
+          <div class="footer-contact-item" data-cms="footer-phone">
+            <span>&#128222;</span>
+            <span>(317) 555-0192</span>
+          </div>
+          <div class="footer-contact-item" data-cms="footer-email">
+            <span>&#9993;</span>
+            <span>hello@fairviewpres.org</span>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <span data-cms="footer-copyright">&copy; 2026 Fairview Presbyterian Church. All rights reserved.</span>
+        <span>
+          <a href="#">Privacy Policy</a> &middot; <a href="#">Accessibility</a>
+        </span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    function toggleNav(btn) {
+      const nav = document.getElementById('site-nav');
+      const open = nav.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open);
+    }
+  </script>
+
+</body>
+</html>
